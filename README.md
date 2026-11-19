@@ -1,38 +1,25 @@
-# 👋 Hello, World!
+# Hi, I'm Gokul 👋
 
-I'm **Gokul Krishna B**, currently pursuing a **PhD in Physics** at **IIT Gandhinagar**, specializing in Particle Physics Phenomenology. With a strong foundation in analytical problem-solving and computational techniques, I am passionate about transitioning into the dynamic fields of **Software Development** and **Machine Learning**.
+**Physics PhD (IIT Gandhinagar) moving into data science and analytics.**
+I spent 5+ years working on statistical modelling, Monte Carlo simulation and signal-versus-background analysis on large simulated datasets, and I'm now applying those skills to business data, with SQL, Python and machine learning.
 
----
+📍 Bengaluru, India  
+🎓 PhD, Particle Physics Phenomenology, IIT Gandhinagar  
+👨‍🏫 Assistant Professor of Physics (Engineering Physics, Quantum Mechanics)  
+🔎 Looking for: Data Analyst / Data Scientist roles
 
-## 🌟 About Me
+## What I'm working on
+- **[Olist E-commerce Analysis](https://github.com/gokulkrishnab-gkb/olist-ecommerce-analysis)**: SQL and Python analysis of about 100k marketplace orders. Revenue grew about 9x in 2017 and then flattened, and only about 3% of customers ordered again, so growth depended on acquiring new customers. Covers CTEs, window functions, cohort retention and delivery performance.
+- Next: A/B test analysis, customer churn prediction with a cost-based decision threshold, and a deployed ML demo.
 
-- 👀 **Interests:** Computational Physics, Machine Learning, AI for Scientific Research, Data Science, and Open Source Contributions.
-- 🌱 **Currently Learning:** 
-  - Advanced Machine Learning Algorithms
-  - Software Development Best Practices
-  - Python Libraries for AI (e.g., TensorFlow, PyTorch, Scikit-learn)
-  - Deployment Tools and Cloud Platforms
-- 💞️ **Looking to Collaborate On:** AI/ML projects, data visualization tools, or innovative software solutions combining physics and machine learning.
-- 📫 **Reach Me At:** 
-  - **Email:** gokulkrishnaphy@gmail.com
-  - **LinkedIn:** [https://www.linkedin.com/in/gokulkrishna-balakrishna/](#)
+## Skills
+**Languages:** Python, SQL, C++  
+**Data and ML:** pandas, NumPy, scikit-learn, matplotlib, seaborn  
+**Statistics:** hypothesis testing, significance estimation, likelihood methods  
+**Tools:** Git/GitHub, Jupyter, ROOT, LaTeX
 
----
+## Research
+Published work on collider phenomenology, including a method for optimising cut-and-count event selection (*Phys. Rev. D*). [All publications on INSPIRE-HEP](https://inspirehep.net/authors/1879786)
 
-## 💻 Tech Stack & Skills
-
-- **Programming Languages:** Python, C++, MATLAB
-- **Frameworks & Libraries:** TensorFlow, PyTorch, NumPy, Pandas, Matplotlib, Scikit-learn
-- **Tools & Platforms:** Git, Jupyter Notebook, VS Code
-- **Scientific Computing:** Monte Carlo Simulations, Numerical Methods, Data Analysis
-- **Soft Skills:** Critical Thinking, Problem Solving, Communication, Collaboration
-
----
-
-## 📈 GitHub Stats
-
-![Gokul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=gokulkrishnab-gkb&show_icons=true&theme=radical)
-
----
-
-Feel free to connect or collaborate! Let's build something impactful together. 😊
+## Elsewhere
+[LinkedIn](https://www.linkedin.com/in/gokulkrishna-balakrishna/) · [LeetCode](https://leetcode.com/u/gokulkrishnab/) · [YouTube lectures](https://www.youtube.com/@lectures-gokulkrishnab)
