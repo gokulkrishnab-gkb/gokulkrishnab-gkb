@@ -8,8 +8,10 @@ I spent 5+ years working on statistical modelling, Monte Carlo simulation and si
 👨‍🏫 Assistant Professor of Physics (Engineering Physics, Quantum Mechanics)  
 🔎 Looking for: Data Analyst / Data Scientist roles
 
-## What I'm working on
+## Project Portfolio
 - **[Olist E-commerce Analysis](https://github.com/gokulkrishnab-gkb/olist-ecommerce-analysis)**: SQL and Python analysis of about 100k marketplace orders. Revenue grew about 9x in 2017 and then flattened, and only about 3% of customers ordered again, so growth depended on acquiring new customers. Covers CTEs, window functions, cohort retention and delivery performance, late deliveries score about 2 points lower in reviews.
+  
+## What I'm working on
 - Next: A/B test analysis, customer churn prediction with a cost-based decision threshold, and a deployed ML demo.
 
 ## Skills
