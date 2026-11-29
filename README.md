@@ -14,7 +14,7 @@ I spent 5+ years working on statistical modelling, Monte Carlo simulation and si
   
 ## What I'm working on
 
-- Next: customer churn prediction with a cost-based decision threshold, and a deployed ML demo.
+- **[Customer Churn Prediction](https://github.com/gokulkrishnab-gkb/churn-prediction)** (in progress): predicting which telecom customers will leave and turning the model into a cost-based decision on who gets a retention offer.
   
 ## Skills
 **Languages:** Python, SQL, C++  
