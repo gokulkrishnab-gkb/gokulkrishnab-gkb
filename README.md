@@ -12,7 +12,8 @@ I spent 5+ years working on statistical modelling, Monte Carlo simulation and si
 - **[Olist E-commerce Analysis](https://github.com/gokulkrishnab-gkb/olist-ecommerce-analysis)**: SQL and Python analysis of about 100k marketplace orders. Revenue grew about 9x in 2017 and then flattened, and only about 3% of customers ordered again, so growth depended on acquiring new customers. Covers CTEs, window functions, cohort retention and delivery performance, late deliveries score about 2 points lower in reviews.
 - **[Cookie Cats A/B Test](https://github.com/gokulkrishnab-gkb/cookie-cats-ab-test)**: A/B test analysis of about 90k mobile-game players. The later gate lowered 7-day retention by 0.82 points (p = 0.0016), so the recommendation was not to ship. Includes confidence intervals, bootstrap, power analysis and a simulation of why peeking inflates false positives.
 - **[Customer Churn Prediction](https://github.com/gokulkrishnab-gkb/churn-prediction)**: predicts which telecom customers will leave and turns the model into a cost-based decision on who gets a retention offer. A logistic regression (test ROC-AUC 0.842) with a cost-based threshold targets 40% of customers and catches 78% of churners. Includes SHAP explanations and a recommendation to A/B-test the offer.
-- **[Churn Model Service](https://github.com/gokulkrishnab-gkb/churn-model-service)** (in progress): serving the churn model as a REST API and web app, with tests, Docker and MLflow tracking.
+- **[Churn Model Service](https://github.com/gokulkrishnab-gkb/churn-model-service)** ([live app](https://churn-model-service-bxxhuzz5dce8pnz7r6eneh.streamlit.app/)): the churn model served as a validated FastAPI service and a Streamlit app, with 10 pytest tests, a Docker image and MLflow model registry.
+- Next: time-series forecasting.
   
   
 ## Skills
